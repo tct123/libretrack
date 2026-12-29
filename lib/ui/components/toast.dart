@@ -17,7 +17,7 @@
 // along with LibreTrack.  If not, see <http://www.gnu.org/licenses/>.
 
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:fluttertoast/fluttertoast.dart' as fluttertoast;
 import 'package:libretrack/core/platform_info.dart';
 import 'package:libretrack/injector.dart';

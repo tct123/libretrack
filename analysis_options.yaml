@@ -6,3 +6,10 @@ analyzer:
     - lib/**.freezed.dart
     - lib/**.config.dart
     - lib/generated/**.dart
+    - build/**
+    - android/**
+    - ios/**
+    - macos/**
+    - linux/**
+    - web/**
+    - windows/**

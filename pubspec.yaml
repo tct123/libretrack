@@ -76,6 +76,7 @@ dependencies:
   workmanager: ^0.9.0+2
   xml: ^6.5.0
 
+  material_ui: any
 dependency_overrides:
   #TODO: https://github.com/KasemJaffer/receive_sharing_intent/issues/306
   receive_sharing_intent:
@@ -99,6 +100,7 @@ dev_dependencies:
 # following page: https://dart.dev/tools/pub/pubspec
 
 # The following section is specific to Flutter.
+  shared_preferences_platform_interface: any
 flutter:
   generate: true
   # The following line ensures that the Material Icons font is

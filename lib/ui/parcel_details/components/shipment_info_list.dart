@@ -17,7 +17,7 @@
 // along with LibreTrack.  If not, see <http://www.gnu.org/licenses/>.
 
 import 'package:expandable_page_view/expandable_page_view.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:libretrack/core/entity/entity.dart';
 import 'package:libretrack/ui/components/widget.dart';
 import 'package:libretrack/ui/parcel_details/model/utils.dart';

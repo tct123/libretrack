@@ -19,7 +19,7 @@
 import 'dart:ui' as ui;
 
 import 'package:bloc/bloc.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:intl/intl.dart';
 import 'package:libretrack/core/entity/dimensions.dart';
 import 'package:libretrack/core/entity/entity.dart';

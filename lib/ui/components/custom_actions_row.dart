@@ -1,7 +1,7 @@
 // Source: https://stackoverflow.com/a/59908806/5994250
 
 import 'package:collection/collection.dart' show IterableExtension;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class CustomActionsRow extends StatelessWidget {
   final double availableWidth;
